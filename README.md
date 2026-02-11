@@ -6,8 +6,8 @@ Written for the fantastic **Operating Systems Design and Security** course at th
 
 ## Contents
 
-- [`paper.pdf`](paper.pdf) — Full survey paper
-- [`presentation.pdf`](presentation.pdf) — Slide deck
+- [`Careless_Whisper_Review.pdf`](Careless_Whisper_Review.pdf) -> Full survey paper
+- [`Careless Whisper Survey Slides.pdf`](Careless%20Whisper%20Survey%20Slides.pdf) -> Slides Presentation
 
 ## Credit Where Credit Is Due
 
